@@ -1,6 +1,6 @@
 ## Linux Roulette (Bash)
 
-Script sederhana ini berisi game Linux Roulette, jika kalian menang kalian dapatreward jika kalah OS melayang.
+Script sederhana ini berisi game Linux Roulette, jika kalian menang kalian dapat reward, jika kalah OS melayang.
 Cocok jika kalian suka taruhan setengah mati.
 
 ---
