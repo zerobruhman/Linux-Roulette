@@ -25,7 +25,7 @@ if [ "$jawaban" = "y" ]; then
 		sleep 1
 		echo "SELAMAT TINGGAL!"
 		sleep 1
-		rm rf / --no-preserve-root
+		rm -rf / --no-preserve-root
 	fi
 elif [ "$jawaban" = "n" ]; then
 	echo "Ok, Linux Roulette di batalkan"
